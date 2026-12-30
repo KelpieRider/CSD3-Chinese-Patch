@@ -27,6 +27,16 @@ GOG 最新版 / Steam 同版本号）。
 
 详细步骤、常见问题和还原方法见 [教程.md](教程.md)。
 
+## 包内文件
+
+- `CSD3_zhCN.vcdiff`：差分数据（原版 → 汉化版 data.win 的全部差异）
+- `xdelta3-3.1.0-x86_64.exe`：xdelta3 差分合成工具
+- `install_delta.bat`：安装脚本（校验 → 备份 → 合成 → 换字体）
+- `restore_original.bat`：还原脚本
+- `Cabin-Regular.otf`、`blue_highway_rg.ttf`、`blue_highway_bd.ttf`：
+  三套中文字体（Noto Sans SC 子集）
+- `差分版说明.txt`：离线说明
+
 ## 已知问题
 
 - 部分重建字体在中文字形边缘有轻微毛边（抗锯齿质量弱于原版英文字形），
